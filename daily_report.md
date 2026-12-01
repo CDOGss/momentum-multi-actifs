@@ -1,48 +1,48 @@
-# 🧭 Rotation momentum multi-actifs — 2026-11-27
+# 🧭 Rotation momentum multi-actifs — 2026-11-30
 
 ## 💼 Situation
-- **Valeur du portefeuille : 9,487.81 $** (-5.12% depuis le départ)
-- Benchmark S&P 500 : -3.51% — Benchmark 60/40 : -2.96%
-- Régime mécanique : **mixte** — VIX : 23.8
+- **Valeur du portefeuille : 9,486.83 $** (-5.13% depuis le départ)
+- Benchmark S&P 500 : -2.90% — Benchmark 60/40 : -2.61%
+- Régime mécanique : **mixte** — VIX : 21.1
 - Frais cumulés depuis le départ : 11.98 $
 
 ## 📌 Positions
 | ETF | Nom | Valeur | Prix | Prix de revient |
 |---|---|---:|---:|---:|
-| **DBC** | Matières premières (panier large) | 3,032.67 $ | 29.55 $ | 28.79 $ |
-| **EFA** | Actions internationales développées | 3,229.16 $ | 100.52 $ | 103.70 $ |
-| **SPY** | S&P 500 (actions US) | 3,225.99 $ | 728.32 $ | 752.10 $ |
+| **DBC** | Matières premières (panier large) | 3,014.19 $ | 29.37 $ | 28.79 $ |
+| **EFA** | Actions internationales développées | 3,226.27 $ | 100.43 $ | 103.70 $ |
+| **SPY** | S&P 500 (actions US) | 3,246.36 $ | 732.92 $ | 752.10 $ |
 
 ## 📊 Classement momentum du jour
 | Rang | ETF | Score | 3 mois | 6 mois | 12 mois | Momentum absolu |
 |---|---|---:|---:|---:|---:|:---:|
-| #1 | **DBC** 📌 | +10.6% | -4.0% | +0.2% | +35.6% | ✅ |
-| #2 | **VNQ** | +4.1% | -0.2% | +2.3% | +10.2% | ✅ |
-| #3 | **EFA** 📌 | +0.5% | -6.7% | -2.6% | +10.8% | ❌ |
-| #4 | **SPY** 📌 | +0.2% | -5.1% | -3.2% | +9.1% | ❌ |
-| #5 | **TLT** | -3.1% | -0.8% | -3.0% | -5.7% | ❌ |
-| #6 | **QQQ** | -4.4% | -9.0% | -11.6% | +7.4% | ❌ |
-| #7 | **EEM** | -6.1% | -13.5% | -14.9% | +10.0% | ❌ |
-| #8 | **GLD** | -16.7% | -18.2% | -19.8% | -12.0% | ❌ |
-| refuge | **IEF** | -1.2% | -0.2% | -1.1% | -2.3% | ❌ |
+| #1 | **DBC** 📌 | +8.4% | -6.2% | -2.1% | +33.4% | ✅ |
+| #2 | **VNQ** | +3.6% | -0.5% | +2.9% | +8.5% | ✅ |
+| #3 | **SPY** 📌 | +0.6% | -4.2% | -2.9% | +9.0% | ❌ |
+| #4 | **EFA** 📌 | +0.2% | -6.5% | -2.3% | +9.5% | ❌ |
+| #5 | **TLT** | -2.9% | -0.0% | -2.7% | -5.9% | ❌ |
+| #6 | **QQQ** | -3.9% | -8.1% | -11.2% | +7.6% | ❌ |
+| #7 | **EEM** | -4.3% | -10.8% | -14.3% | +12.3% | ❌ |
+| #8 | **GLD** | -17.1% | -18.7% | -19.2% | -13.3% | ❌ |
+| refuge | **IEF** | -1.2% | -0.2% | -1.0% | -2.4% | ❌ |
 
 📌 = détenu — ✅/❌ = momentum absolu vs T-Bills (BIL)
 
 ## 🧠 L'œil de l'analyste (IA)
-**Actifs réels en tête avant une rotation défensive sous tension** — régime perçu : `risk_off`
+**Bascule défensive imminente face aux anticipations de hausse de la Fed** — régime perçu : `risk_off`
 
-Le classement momentum reflète un marché fragilisé malgré le rebond hebdomadaire des actions. Seuls deux actifs conservent un momentum absolu positif face aux T-Bills : les matières premières (DBC, +10,6 %) et l'immobilier américain (VNQ, +4,1 %), portés par leur performance sur 12 mois. Toutes les poches actions (EFA, SPY, QQQ, EEM) et obligataires (TLT, IEF) affichent un momentum absolu négatif, avec des rendements négatifs à 3 et 6 mois. Ce constat justifie un diagnostic risk-off face à un VIX élevé à 23,8. Cette lecture concorde avec l'actualité macroéconomique : les craintes d'inflation américaine et les signaux d'une possible hausse des taux de la Fed pèsent simultanément sur la duration et sur les valorisations boursières. Le rebond récent de Wall Street crée toutefois une divergence tactique avec cette tendance de fond dégradée. À quatre jours de la rotation du 1er décembre, le portefeuille reste exposé via EFA et SPY en momentum négatif, alors que VNQ les devance désormais et qu'IEF échoue comme valeur refuge, préparant un repli mécanique partiel vers le cash.
+Le classement momentum révèle une nette détérioration du marché à la veille de la rotation du 1er décembre. Seuls DBC (+8,4 %) et VNQ (+3,6 %) conservent un momentum absolu positif face aux T-Bills. Toutes les actions (SPY, EFA, QQQ, EEM), l'or (GLD à -17,1 %) et même le refuge obligataire (IEF à -1,2 %) affichent un momentum absolu négatif. Le portefeuille (-5,13 %) s'apprête ainsi à quitter EFA (classé #4) et SPY (momentum négatif) au profit de VNQ et du cash. Cette tension reflète l'actualité macroéconomique : une hausse des taux de la Fed en décembre, pricée à 95 %, pousse les rendements courts et relève mécaniquement le seuil des T-Bills. De plus, la domination de DBC est fragile, portée uniquement par son gain à 12 mois (+33,4 %) alors que sa tendance à 3 mois (-6,2 %) souffre de la vigueur du dollar. Malgré un rebond ponctuel de Wall Street, le VIX à 21,1 et les alertes de la BCE sur le marché repo traduisent un régime tendu.
 
 **Risques :**
-- ⚠️ Exposition transitoire de 68 % du portefeuille sur EFA et SPY, déjà en momentum absolu négatif avant le 1er décembre, accentuant la sous-performance (-5,12 % contre -2,96 % pour le 60/40) en cas de rechute boursière.
-- ⚠️ Risque de durcissement monétaire de la Fed lié à l'inflation américaine, qui frapperait simultanément les actions et l'immobilier coté (VNQ, candidat #2) en cas de remontée des taux longs.
-- ⚠️ Essoufflement à court terme de DBC (-4,0 % sur 3 mois, +0,2 % sur 6 mois), dont la première place (+10,6 %) repose essentiellement sur sa hausse à 12 mois (+35,6 %).
-- ⚠️ Inefficacité du refuge obligataire : avec IEF (-1,2 %) et TLT (-3,1 %) en momentum absolu négatif, le portefeuille ne bénéficie pas d'amortisseur obligataire.
+- ⚠️ Exposition résiduelle aux actions (SPY et EFA représentent environ 68 % du portefeuille) jusqu'à l'exécution de la rotation du 1er décembre avec un VIX à 21,1.
+- ⚠️ Retournement en cours sur DBC dont les performances à 3 mois (-6,2 %) et 6 mois (-2,1 %) sont négatives face à la vigueur du dollar.
+- ⚠️ Risque de faux signal (whipsaw) si le rebond récent des valeurs technologiques se propage au S&P 500 juste après une sortie mécanique vers le cash.
+- ⚠️ Tensions de liquidité sur les marchés repo signalées par la BCE et la BoE, susceptibles d'amplifier la volatilité multi-actifs.
 
 **À surveiller :**
-- 👁️ Rotation mensuelle du 2026-12-01 : sortie attendue de SPY (#4) et d'EFA (#3, momentum absolu négatif) au profit d'une entrée de VNQ (#2) et d'une bascule en cash tant qu'IEF (-1,2 %) reste négatif.
-- 👁️ Seuils à court terme sur VNQ (3 mois à -0,2 %) et DBC (6 mois à +0,2 %) : un passage en territoire négatif sur ces horizons fragiliserait leur momentum absolu positif.
-- 👁️ Publications d'inflation américaines et communications de la Fed la semaine prochaine, susceptibles de tendre les taux longs et de maintenir le VIX au-dessus de 23,8.
+- 👁️ Rotation mensuelle du 2026-12-01 : sortie mécanique attendue de EFA et SPY vers VNQ (#2) et le cash tant que IEF (-1,2 %) reste en momentum absolu négatif.
+- 👁️ Momentum de VNQ (score +3,6 %, mais 3 mois à -0,5 %) très sensible à une nouvelle poussée des taux avant la décision de la Fed en décembre.
+- 👁️ Données d'inflation IPCH en zone euro (pression sur l'euro sous 1,0900 et sur EFA) et auditions de Jensen Huang pour la dynamique des semi-conducteurs.
 
 ---
 *Rapport généré automatiquement — expérience à blanc, aucun argent réel, ceci n'est pas un conseil en investissement.*

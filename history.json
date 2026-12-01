@@ -13613,5 +13613,173 @@
       ],
       "modele": "gemini-4-hydrogen"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "nav": 9486.83,
+    "bench_spy": 9709.99,
+    "bench_6040": 9738.76,
+    "cash": 0.0,
+    "frais_cumules": 11.98,
+    "vix": 21.1,
+    "regime_strategie": "mixte",
+    "rebalance": false,
+    "trades": [],
+    "positions": [
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "parts": 102.6283,
+        "prix": 29.37,
+        "valeur": 3014.19,
+        "prix_revient": 28.79,
+        "date_achat": "2026-07-15"
+      },
+      {
+        "ticker": "EFA",
+        "nom": "Actions internationales développées",
+        "parts": 32.1246,
+        "prix": 100.43,
+        "valeur": 3226.27,
+        "prix_revient": 103.7,
+        "date_achat": "2026-11-02"
+      },
+      {
+        "ticker": "SPY",
+        "nom": "S&P 500 (actions US)",
+        "parts": 4.4294,
+        "prix": 732.92,
+        "valeur": 3246.36,
+        "prix_revient": 752.1,
+        "date_achat": "2026-11-02"
+      }
+    ],
+    "momentum": [
+      {
+        "ticker": "SPY",
+        "nom": "S&P 500 (actions US)",
+        "type": "risque",
+        "r3m": -0.0421,
+        "r6m": -0.0289,
+        "r12m": 0.09,
+        "score": 0.0063,
+        "excess": -0.0153,
+        "selectionne": true,
+        "rang": 3
+      },
+      {
+        "ticker": "QQQ",
+        "nom": "Nasdaq 100 (tech US)",
+        "type": "risque",
+        "r3m": -0.0808,
+        "r6m": -0.112,
+        "r12m": 0.0765,
+        "score": -0.0388,
+        "excess": -0.0604,
+        "selectionne": false,
+        "rang": 6
+      },
+      {
+        "ticker": "EFA",
+        "nom": "Actions internationales développées",
+        "type": "risque",
+        "r3m": -0.0653,
+        "r6m": -0.0232,
+        "r12m": 0.0948,
+        "score": 0.0021,
+        "excess": -0.0195,
+        "selectionne": true,
+        "rang": 4
+      },
+      {
+        "ticker": "EEM",
+        "nom": "Actions émergentes",
+        "type": "risque",
+        "r3m": -0.1083,
+        "r6m": -0.1428,
+        "r12m": 0.1233,
+        "score": -0.0426,
+        "excess": -0.0642,
+        "selectionne": false,
+        "rang": 7
+      },
+      {
+        "ticker": "GLD",
+        "nom": "Or",
+        "type": "risque",
+        "r3m": -0.1867,
+        "r6m": -0.1924,
+        "r12m": -0.133,
+        "score": -0.1707,
+        "excess": -0.1924,
+        "selectionne": false,
+        "rang": 8
+      },
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "type": "risque",
+        "r3m": -0.0617,
+        "r6m": -0.0207,
+        "r12m": 0.3339,
+        "score": 0.0838,
+        "excess": 0.0622,
+        "selectionne": true,
+        "rang": 1
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "type": "risque",
+        "r3m": -0.0048,
+        "r6m": 0.029,
+        "r12m": 0.0847,
+        "score": 0.0363,
+        "excess": 0.0147,
+        "selectionne": false,
+        "rang": 2
+      },
+      {
+        "ticker": "TLT",
+        "nom": "Obligations US 20+ ans",
+        "type": "risque",
+        "r3m": -0.0003,
+        "r6m": -0.0273,
+        "r12m": -0.0585,
+        "score": -0.0287,
+        "excess": -0.0503,
+        "selectionne": false,
+        "rang": 5
+      },
+      {
+        "ticker": "IEF",
+        "nom": "Obligations US 7-10 ans (refuge)",
+        "type": "refuge",
+        "r3m": -0.0016,
+        "r6m": -0.0101,
+        "r12m": -0.0241,
+        "score": -0.0119,
+        "excess": -0.0336,
+        "selectionne": false,
+        "rang": null
+      }
+    ],
+    "ia": {
+      "regime": "risk_off",
+      "titre": "Bascule défensive imminente face aux anticipations de hausse de la Fed",
+      "commentaire": "Le classement momentum révèle une nette détérioration du marché à la veille de la rotation du 1er décembre. Seuls DBC (+8,4 %) et VNQ (+3,6 %) conservent un momentum absolu positif face aux T-Bills. Toutes les actions (SPY, EFA, QQQ, EEM), l'or (GLD à -17,1 %) et même le refuge obligataire (IEF à -1,2 %) affichent un momentum absolu négatif. Le portefeuille (-5,13 %) s'apprête ainsi à quitter EFA (classé #4) et SPY (momentum négatif) au profit de VNQ et du cash. Cette tension reflète l'actualité macroéconomique : une hausse des taux de la Fed en décembre, pricée à 95 %, pousse les rendements courts et relève mécaniquement le seuil des T-Bills. De plus, la domination de DBC est fragile, portée uniquement par son gain à 12 mois (+33,4 %) alors que sa tendance à 3 mois (-6,2 %) souffre de la vigueur du dollar. Malgré un rebond ponctuel de Wall Street, le VIX à 21,1 et les alertes de la BCE sur le marché repo traduisent un régime tendu.",
+      "risques": [
+        "Exposition résiduelle aux actions (SPY et EFA représentent environ 68 % du portefeuille) jusqu'à l'exécution de la rotation du 1er décembre avec un VIX à 21,1.",
+        "Retournement en cours sur DBC dont les performances à 3 mois (-6,2 %) et 6 mois (-2,1 %) sont négatives face à la vigueur du dollar.",
+        "Risque de faux signal (whipsaw) si le rebond récent des valeurs technologiques se propage au S&P 500 juste après une sortie mécanique vers le cash.",
+        "Tensions de liquidité sur les marchés repo signalées par la BCE et la BoE, susceptibles d'amplifier la volatilité multi-actifs."
+      ],
+      "a_surveiller": [
+        "Rotation mensuelle du 2026-12-01 : sortie mécanique attendue de EFA et SPY vers VNQ (#2) et le cash tant que IEF (-1,2 %) reste en momentum absolu négatif.",
+        "Momentum de VNQ (score +3,6 %, mais 3 mois à -0,5 %) très sensible à une nouvelle poussée des taux avant la décision de la Fed en décembre.",
+        "Données d'inflation IPCH en zone euro (pression sur l'euro sous 1,0900 et sur EFA) et auditions de Jensen Huang pour la dynamique des semi-conducteurs."
+      ],
+      "modele": "gemini-4-hydrogen"
+    }
   }
 ]
