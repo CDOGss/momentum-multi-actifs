@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-30",
-  "prochaine_rotation": "2026-12-01",
+  "date": "2026-12-03",
+  "prochaine_rotation": "2027-01-01",
   "regime_strategie": "mixte",
   "ia": {
     "regime": "risk_off",
-    "titre": "Bascule défensive imminente face aux anticipations de hausse de la Fed",
-    "commentaire": "Le classement momentum révèle une nette détérioration du marché à la veille de la rotation du 1er décembre. Seuls DBC (+8,4 %) et VNQ (+3,6 %) conservent un momentum absolu positif face aux T-Bills. Toutes les actions (SPY, EFA, QQQ, EEM), l'or (GLD à -17,1 %) et même le refuge obligataire (IEF à -1,2 %) affichent un momentum absolu négatif. Le portefeuille (-5,13 %) s'apprête ainsi à quitter EFA (classé #4) et SPY (momentum négatif) au profit de VNQ et du cash. Cette tension reflète l'actualité macroéconomique : une hausse des taux de la Fed en décembre, pricée à 95 %, pousse les rendements courts et relève mécaniquement le seuil des T-Bills. De plus, la domination de DBC est fragile, portée uniquement par son gain à 12 mois (+33,4 %) alors que sa tendance à 3 mois (-6,2 %) souffre de la vigueur du dollar. Malgré un rebond ponctuel de Wall Street, le VIX à 21,1 et les alertes de la BCE sur le marché repo traduisent un régime tendu.",
+    "titre": "Sortie totale des actions face au durcissement monétaire de la Fed",
+    "commentaire": "Le rebalancement mensuel acte une rupture nette : la stratégie liquide intégralement ses positions actions (vente de SPY et EFA) pour se replier sur l'immobilier (VNQ), renforcer marginalement les matières premières (DBC) et conserver un tiers en liquidités. Ce basculement traduit une dégradation généralisée du momentum : tous les indices actions (EFA, SPY, QQQ, EEM) et obligataires (IEF, TLT) affichent désormais un momentum absolu négatif face aux T-Bills, avec des performances négatives sur 3 et 6 mois. Seuls DBC (+9,5 %) et VNQ (+3,9 %) résistent, portés par leur socle à 12 mois (+34,5 % et +10,4 %), bien que leur dynamique à 3 mois s'essouffle (-6,3 % et -0,1 %). Ce positionnement défensif est cohérent avec l'actualité macroéconomique : les marchés anticipent de nouvelles hausses de taux de la Fed sur fond d'inflation persistante et attendent fébrilement les chiffres de l'emploi américain. Le repli simultané des actions et des obligations illustre un régime de resserrement monétaire sévère, où le refuge obligataire IEF (-2,3 %) reste inopérant.",
     "risques": [
-      "Exposition résiduelle aux actions (SPY et EFA représentent environ 68 % du portefeuille) jusqu'à l'exécution de la rotation du 1er décembre avec un VIX à 21,1.",
-      "Retournement en cours sur DBC dont les performances à 3 mois (-6,2 %) et 6 mois (-2,1 %) sont négatives face à la vigueur du dollar.",
-      "Risque de faux signal (whipsaw) si le rebond récent des valeurs technologiques se propage au S&P 500 juste après une sortie mécanique vers le cash.",
-      "Tensions de liquidité sur les marchés repo signalées par la BCE et la BoE, susceptibles d'amplifier la volatilité multi-actifs."
+      "Correction prolongée des matières premières (DBC déjà à -6,3 % sur 3 mois) sous l'effet des pressions à moyen terme sur le brut.",
+      "Sensibilité élevée de l'immobilier coté (VNQ) au durcissement des conditions de financement si la Fed confirme plusieurs hausses de taux.",
+      "Risque de faux signal (whipsaw) en cas de rebond brutal des actions américaines après le rapport sur l'emploi, alors que le portefeuille vient de solder SPY et EFA.",
+      "Concentration du risque actif sur deux classes d'actifs sensibles à l'inflation (DBC et VNQ) en l'absence de refuge obligataire éligible."
     ],
     "a_surveiller": [
-      "Rotation mensuelle du 2026-12-01 : sortie mécanique attendue de EFA et SPY vers VNQ (#2) et le cash tant que IEF (-1,2 %) reste en momentum absolu négatif.",
-      "Momentum de VNQ (score +3,6 %, mais 3 mois à -0,5 %) très sensible à une nouvelle poussée des taux avant la décision de la Fed en décembre.",
-      "Données d'inflation IPCH en zone euro (pression sur l'euro sous 1,0900 et sur EFA) et auditions de Jensen Huang pour la dynamique des semi-conducteurs."
+      "Publication de l'emploi américain ce vendredi 2026-12-04 et prochaine réunion de la Fed ce mois-ci, déterminantes pour la trajectoire des taux et de VNQ.",
+      "Seuil de bascule du momentum absolu de VNQ (3m à -0,1 %) et de DBC (3m à -6,3 %) d'ici la prochaine rotation du 2027-01-01, pouvant déclencher un passage en régime défensif complet.",
+      "Écart minime entre EFA (+1,3 %) et SPY (+1,2 %) pour le 3e rang et éventuel redressement d'IEF (-2,3 %) comme valeur refuge."
     ],
     "modele": "gemini-4-hydrogen"
   }

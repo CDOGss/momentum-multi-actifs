@@ -13781,5 +13781,197 @@
       ],
       "modele": "gemini-4-hydrogen"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "nav": 9620.92,
+    "bench_spy": 9792.93,
+    "bench_6040": 9734.54,
+    "cash": 3206.97,
+    "frais_cumules": 16.93,
+    "vix": 18.5,
+    "regime_strategie": "mixte",
+    "rebalance": true,
+    "trades": [
+      {
+        "ticker": "DBC",
+        "sens": "achat",
+        "montant": 132.23,
+        "prix": 29.96,
+        "parts": 4.4134,
+        "frais": 0.07
+      },
+      {
+        "ticker": "EFA",
+        "sens": "vente",
+        "montant": 3277.03,
+        "prix": 102.01,
+        "parts": 32.1246,
+        "frais": 1.64
+      },
+      {
+        "ticker": "SPY",
+        "sens": "vente",
+        "montant": 3274.09,
+        "prix": 739.18,
+        "parts": 4.4294,
+        "frais": 1.64
+      },
+      {
+        "ticker": "VNQ",
+        "sens": "achat",
+        "montant": 3206.97,
+        "prix": 95.72,
+        "parts": 33.5037,
+        "frais": 1.6
+      }
+    ],
+    "positions": [
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "parts": 107.0418,
+        "prix": 29.96,
+        "valeur": 3206.97,
+        "prix_revient": 28.84,
+        "date_achat": "2026-07-15"
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "parts": 33.5037,
+        "prix": 95.72,
+        "valeur": 3206.97,
+        "prix_revient": 95.72,
+        "date_achat": "2026-12-03"
+      }
+    ],
+    "momentum": [
+      {
+        "ticker": "SPY",
+        "nom": "S&P 500 (actions US)",
+        "type": "risque",
+        "r3m": -0.0416,
+        "r6m": -0.0187,
+        "r12m": 0.0963,
+        "score": 0.012,
+        "excess": -0.0063,
+        "selectionne": false,
+        "rang": 4
+      },
+      {
+        "ticker": "QQQ",
+        "nom": "Nasdaq 100 (tech US)",
+        "type": "risque",
+        "r3m": -0.0624,
+        "r6m": -0.0905,
+        "r12m": 0.0857,
+        "score": -0.0224,
+        "excess": -0.0407,
+        "selectionne": false,
+        "rang": 5
+      },
+      {
+        "ticker": "EFA",
+        "nom": "Actions internationales développées",
+        "type": "risque",
+        "r3m": -0.0573,
+        "r6m": -0.0126,
+        "r12m": 0.1101,
+        "score": 0.0134,
+        "excess": -0.0049,
+        "selectionne": false,
+        "rang": 3
+      },
+      {
+        "ticker": "EEM",
+        "nom": "Actions émergentes",
+        "type": "risque",
+        "r3m": -0.1026,
+        "r6m": -0.1192,
+        "r12m": 0.1369,
+        "score": -0.0283,
+        "excess": -0.0466,
+        "selectionne": false,
+        "rang": 6
+      },
+      {
+        "ticker": "GLD",
+        "nom": "Or",
+        "type": "risque",
+        "r3m": -0.1643,
+        "r6m": -0.1664,
+        "r12m": -0.1147,
+        "score": -0.1485,
+        "excess": -0.1668,
+        "selectionne": false,
+        "rang": 8
+      },
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "type": "risque",
+        "r3m": -0.0626,
+        "r6m": 0.0027,
+        "r12m": 0.3453,
+        "score": 0.0951,
+        "excess": 0.0768,
+        "selectionne": true,
+        "rang": 1
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "type": "risque",
+        "r3m": -0.0011,
+        "r6m": 0.0135,
+        "r12m": 0.1042,
+        "score": 0.0389,
+        "excess": 0.0206,
+        "selectionne": true,
+        "rang": 2
+      },
+      {
+        "ticker": "TLT",
+        "nom": "Obligations US 20+ ans",
+        "type": "risque",
+        "r3m": -0.0188,
+        "r6m": -0.0472,
+        "r12m": -0.0617,
+        "score": -0.0426,
+        "excess": -0.0609,
+        "selectionne": false,
+        "rang": 7
+      },
+      {
+        "ticker": "IEF",
+        "nom": "Obligations US 7-10 ans (refuge)",
+        "type": "refuge",
+        "r3m": -0.0138,
+        "r6m": -0.023,
+        "r12m": -0.0312,
+        "score": -0.0227,
+        "excess": -0.041,
+        "selectionne": false,
+        "rang": null
+      }
+    ],
+    "ia": {
+      "regime": "risk_off",
+      "titre": "Sortie totale des actions face au durcissement monétaire de la Fed",
+      "commentaire": "Le rebalancement mensuel acte une rupture nette : la stratégie liquide intégralement ses positions actions (vente de SPY et EFA) pour se replier sur l'immobilier (VNQ), renforcer marginalement les matières premières (DBC) et conserver un tiers en liquidités. Ce basculement traduit une dégradation généralisée du momentum : tous les indices actions (EFA, SPY, QQQ, EEM) et obligataires (IEF, TLT) affichent désormais un momentum absolu négatif face aux T-Bills, avec des performances négatives sur 3 et 6 mois. Seuls DBC (+9,5 %) et VNQ (+3,9 %) résistent, portés par leur socle à 12 mois (+34,5 % et +10,4 %), bien que leur dynamique à 3 mois s'essouffle (-6,3 % et -0,1 %). Ce positionnement défensif est cohérent avec l'actualité macroéconomique : les marchés anticipent de nouvelles hausses de taux de la Fed sur fond d'inflation persistante et attendent fébrilement les chiffres de l'emploi américain. Le repli simultané des actions et des obligations illustre un régime de resserrement monétaire sévère, où le refuge obligataire IEF (-2,3 %) reste inopérant.",
+      "risques": [
+        "Correction prolongée des matières premières (DBC déjà à -6,3 % sur 3 mois) sous l'effet des pressions à moyen terme sur le brut.",
+        "Sensibilité élevée de l'immobilier coté (VNQ) au durcissement des conditions de financement si la Fed confirme plusieurs hausses de taux.",
+        "Risque de faux signal (whipsaw) en cas de rebond brutal des actions américaines après le rapport sur l'emploi, alors que le portefeuille vient de solder SPY et EFA.",
+        "Concentration du risque actif sur deux classes d'actifs sensibles à l'inflation (DBC et VNQ) en l'absence de refuge obligataire éligible."
+      ],
+      "a_surveiller": [
+        "Publication de l'emploi américain ce vendredi 2026-12-04 et prochaine réunion de la Fed ce mois-ci, déterminantes pour la trajectoire des taux et de VNQ.",
+        "Seuil de bascule du momentum absolu de VNQ (3m à -0,1 %) et de DBC (3m à -6,3 %) d'ici la prochaine rotation du 2027-01-01, pouvant déclencher un passage en régime défensif complet.",
+        "Écart minime entre EFA (+1,3 %) et SPY (+1,2 %) pour le 3e rang et éventuel redressement d'IEF (-2,3 %) comme valeur refuge."
+      ],
+      "modele": "gemini-4-hydrogen"
+    }
   }
 ]
