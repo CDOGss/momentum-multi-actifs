@@ -1,21 +1,20 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "prochaine_rotation": "2027-01-01",
   "regime_strategie": "mixte",
   "ia": {
     "regime": "risk_off",
-    "titre": "Sortie totale des actions face au durcissement monétaire de la Fed",
-    "commentaire": "Le rebalancement mensuel acte une rupture nette : la stratégie liquide intégralement ses positions actions (vente de SPY et EFA) pour se replier sur l'immobilier (VNQ), renforcer marginalement les matières premières (DBC) et conserver un tiers en liquidités. Ce basculement traduit une dégradation généralisée du momentum : tous les indices actions (EFA, SPY, QQQ, EEM) et obligataires (IEF, TLT) affichent désormais un momentum absolu négatif face aux T-Bills, avec des performances négatives sur 3 et 6 mois. Seuls DBC (+9,5 %) et VNQ (+3,9 %) résistent, portés par leur socle à 12 mois (+34,5 % et +10,4 %), bien que leur dynamique à 3 mois s'essouffle (-6,3 % et -0,1 %). Ce positionnement défensif est cohérent avec l'actualité macroéconomique : les marchés anticipent de nouvelles hausses de taux de la Fed sur fond d'inflation persistante et attendent fébrilement les chiffres de l'emploi américain. Le repli simultané des actions et des obligations illustre un régime de resserrement monétaire sévère, où le refuge obligataire IEF (-2,3 %) reste inopérant.",
+    "titre": "Tensions monétaires : seuls les actifs réels résistent avant la Fed",
+    "commentaire": "Le classement momentum traduit une nette aversion au risque (VIX à 21,7) : seuls DBC (+9,4 %) et VNQ (+4,8 %) conservent un momentum absolu positif face aux T-Bills. EFA (+1,5 %) et IEF (-1,6 %) échouant au filtre absolu, le dernier tiers du portefeuille reste en cash, illustrant la rareté des refuges alors que les obligations longues (TLT -3,5 %) et l'or (GLD -12,5 %) décrochent simultanément. Sous la surface, le leadership de DBC est fragile : son score repose uniquement sur sa hausse à 12 mois (+33,0 %), tandis que le 3 mois (-6,7 %) signale un net essoufflement. Seul VNQ reste positif sur tous les horizons. Ce tableau concorde avec une actualité macroéconomique tendue. Les doutes autour de l'IA (Nvidia, OpenAI) pèsent sur QQQ (-8,9 % sur 3 mois) et SPY. Surtout, la Fed aborde sa réunion du 9 décembre face à un dilemme critique : une hausse des taux est attendue malgré un recul inattendu de l'emploi américain (-6 000 postes), un cocktail restrictif qui comprime à la fois actions et obligations.",
     "risques": [
-      "Correction prolongée des matières premières (DBC déjà à -6,3 % sur 3 mois) sous l'effet des pressions à moyen terme sur le brut.",
-      "Sensibilité élevée de l'immobilier coté (VNQ) au durcissement des conditions de financement si la Fed confirme plusieurs hausses de taux.",
-      "Risque de faux signal (whipsaw) en cas de rebond brutal des actions américaines après le rapport sur l'emploi, alors que le portefeuille vient de solder SPY et EFA.",
-      "Concentration du risque actif sur deux classes d'actifs sensibles à l'inflation (DBC et VNQ) en l'absence de refuge obligataire éligible."
+      "Retournement de DBC : son score (+9,4 %) dépend uniquement du momentum à 12 mois (+33,0 %) alors que la dynamique à 3 mois (-6,7 %) est déjà négative.",
+      "Sensibilité taux de VNQ : une hausse des taux de la Fed le 9 décembre suivie d'un discours restrictif pour 2027 pèserait directement sur l'immobilier coté.",
+      "Inertie de l'allocation jusqu'au 2027-01-01 : le portefeuille reste exposé à 66 % aux actifs réels durant la fenêtre de volatilité liée aux banques centrales."
     ],
     "a_surveiller": [
-      "Publication de l'emploi américain ce vendredi 2026-12-04 et prochaine réunion de la Fed ce mois-ci, déterminantes pour la trajectoire des taux et de VNQ.",
-      "Seuil de bascule du momentum absolu de VNQ (3m à -0,1 %) et de DBC (3m à -6,3 %) d'ici la prochaine rotation du 2027-01-01, pouvant déclencher un passage en régime défensif complet.",
-      "Écart minime entre EFA (+1,3 %) et SPY (+1,2 %) pour le 3e rang et éventuel redressement d'IEF (-2,3 %) comme valeur refuge."
+      "Décision de taux de la Fed le 9 décembre et projections monétaires pour 2027 face à la contraction de l'emploi US.",
+      "Évolution du momentum à 3 mois et du momentum absolu de DBC d'ici le rééquilibrage du 2027-01-01.",
+      "Franchissement éventuel du seuil des T-Bills par EFA (+1,5 %) ou basculement négatif de VNQ (+4,8 %), qui dicteraient un passage mécanique en régime défensif."
     ],
     "modele": "gemini-4-hydrogen"
   }
