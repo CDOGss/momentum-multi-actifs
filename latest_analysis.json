@@ -1,21 +1,6 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "prochaine_rotation": "2027-01-01",
   "regime_strategie": "mixte",
-  "ia": {
-    "regime": "risk_off",
-    "titre": "Tensions monétaires : seuls les actifs réels résistent avant la Fed",
-    "commentaire": "Le classement momentum traduit une nette aversion au risque (VIX à 21,7) : seuls DBC (+9,4 %) et VNQ (+4,8 %) conservent un momentum absolu positif face aux T-Bills. EFA (+1,5 %) et IEF (-1,6 %) échouant au filtre absolu, le dernier tiers du portefeuille reste en cash, illustrant la rareté des refuges alors que les obligations longues (TLT -3,5 %) et l'or (GLD -12,5 %) décrochent simultanément. Sous la surface, le leadership de DBC est fragile : son score repose uniquement sur sa hausse à 12 mois (+33,0 %), tandis que le 3 mois (-6,7 %) signale un net essoufflement. Seul VNQ reste positif sur tous les horizons. Ce tableau concorde avec une actualité macroéconomique tendue. Les doutes autour de l'IA (Nvidia, OpenAI) pèsent sur QQQ (-8,9 % sur 3 mois) et SPY. Surtout, la Fed aborde sa réunion du 9 décembre face à un dilemme critique : une hausse des taux est attendue malgré un recul inattendu de l'emploi américain (-6 000 postes), un cocktail restrictif qui comprime à la fois actions et obligations.",
-    "risques": [
-      "Retournement de DBC : son score (+9,4 %) dépend uniquement du momentum à 12 mois (+33,0 %) alors que la dynamique à 3 mois (-6,7 %) est déjà négative.",
-      "Sensibilité taux de VNQ : une hausse des taux de la Fed le 9 décembre suivie d'un discours restrictif pour 2027 pèserait directement sur l'immobilier coté.",
-      "Inertie de l'allocation jusqu'au 2027-01-01 : le portefeuille reste exposé à 66 % aux actifs réels durant la fenêtre de volatilité liée aux banques centrales."
-    ],
-    "a_surveiller": [
-      "Décision de taux de la Fed le 9 décembre et projections monétaires pour 2027 face à la contraction de l'emploi US.",
-      "Évolution du momentum à 3 mois et du momentum absolu de DBC d'ici le rééquilibrage du 2027-01-01.",
-      "Franchissement éventuel du seuil des T-Bills par EFA (+1,5 %) ou basculement négatif de VNQ (+4,8 %), qui dicteraient un passage mécanique en régime défensif."
-    ],
-    "modele": "gemini-4-hydrogen"
-  }
+  "ia": null
 }
