@@ -14560,5 +14560,148 @@
       }
     ],
     "ia": null
+  },
+  {
+    "date": "2026-12-10",
+    "nav": 9508.12,
+    "bench_spy": 9320.23,
+    "bench_6040": 9501.29,
+    "cash": 3206.97,
+    "frais_cumules": 16.93,
+    "vix": 25.6,
+    "regime_strategie": "mixte",
+    "rebalance": false,
+    "trades": [],
+    "positions": [
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "parts": 107.0418,
+        "prix": 29.31,
+        "valeur": 3137.39,
+        "prix_revient": 28.84,
+        "date_achat": "2026-07-15"
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "parts": 33.5037,
+        "prix": 94.43,
+        "valeur": 3163.75,
+        "prix_revient": 95.72,
+        "date_achat": "2026-12-03"
+      }
+    ],
+    "momentum": [
+      {
+        "ticker": "SPY",
+        "nom": "S&P 500 (actions US)",
+        "type": "risque",
+        "r3m": -0.0773,
+        "r6m": -0.0416,
+        "r12m": 0.0411,
+        "score": -0.0259,
+        "excess": -0.0475,
+        "selectionne": false,
+        "rang": 5
+      },
+      {
+        "ticker": "QQQ",
+        "nom": "Nasdaq 100 (tech US)",
+        "type": "risque",
+        "r3m": -0.1142,
+        "r6m": -0.116,
+        "r12m": 0.0168,
+        "score": -0.0711,
+        "excess": -0.0927,
+        "selectionne": false,
+        "rang": 6
+      },
+      {
+        "ticker": "EFA",
+        "nom": "Actions internationales développées",
+        "type": "risque",
+        "r3m": -0.0769,
+        "r6m": -0.0446,
+        "r12m": 0.0681,
+        "score": -0.0178,
+        "excess": -0.0394,
+        "selectionne": false,
+        "rang": 4
+      },
+      {
+        "ticker": "EEM",
+        "nom": "Actions émergentes",
+        "type": "risque",
+        "r3m": -0.1598,
+        "r6m": -0.1512,
+        "r12m": 0.0658,
+        "score": -0.0817,
+        "excess": -0.1033,
+        "selectionne": false,
+        "rang": 7
+      },
+      {
+        "ticker": "GLD",
+        "nom": "Or",
+        "type": "risque",
+        "r3m": -0.152,
+        "r6m": -0.1247,
+        "r12m": -0.1272,
+        "score": -0.1346,
+        "excess": -0.1562,
+        "selectionne": false,
+        "rang": 8
+      },
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "type": "risque",
+        "r3m": -0.1161,
+        "r6m": 0.0159,
+        "r12m": 0.3178,
+        "score": 0.0726,
+        "excess": 0.051,
+        "selectionne": true,
+        "rang": 1
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "type": "risque",
+        "r3m": 0.0047,
+        "r6m": -0.0156,
+        "r12m": 0.103,
+        "score": 0.0307,
+        "excess": 0.0092,
+        "selectionne": true,
+        "rang": 2
+      },
+      {
+        "ticker": "TLT",
+        "nom": "Obligations US 20+ ans",
+        "type": "risque",
+        "r3m": 0.0208,
+        "r6m": -0.0287,
+        "r12m": -0.029,
+        "score": -0.0123,
+        "excess": -0.0339,
+        "selectionne": false,
+        "rang": 3
+      },
+      {
+        "ticker": "IEF",
+        "nom": "Obligations US 7-10 ans (refuge)",
+        "type": "refuge",
+        "r3m": 0.0159,
+        "r6m": -0.0098,
+        "r12m": -0.0092,
+        "score": -0.0011,
+        "excess": -0.0226,
+        "selectionne": false,
+        "rang": null
+      }
+    ],
+    "ia": null
   }
 ]
