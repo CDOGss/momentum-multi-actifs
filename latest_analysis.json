@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "prochaine_rotation": "2027-01-01",
   "regime_strategie": "mixte",
   "ia": {
     "regime": "risk_off",
-    "titre": "Inflation persistante et doutes IA : les derniers actifs risqués vacillent.",
-    "commentaire": "Le classement momentum reflète un marché risk-off, confirmé par un VIX à 24,2. Seuls DBC (+4,4%) et VNQ (+3,4%) conservent un momentum absolu positif face aux T-Bills, maintenant la stratégie en régime mixte avec environ un tiers de cash (IEF à +0,4% et TLT à -0,2% restant négatifs en absolu). Ce positionnement contient la baisse du portefeuille à -5,66% contre -7,60% pour le SPY. Toutefois, ce leadership est très fragile. Le score de DBC repose uniquement sur son gain à 12 mois (+27,5%), masquant un décrochage de -15,4% sur 3 mois cohérent avec la chute du pétrole liée à la surproduction. VNQ tient mieux (+1,6% sur 3 mois), mais demeure vulnérable aux taux. La baisse généralisée des actions (SPY -4,2%, QQQ -7,9%, EEM -9,4%) et de l'or (-15,0%) s'aligne avec l'actualité : doutes sur l'IA pesant sur la tech, PPI solide et discours hawkish de la Fed (John Williams anticipant de nouvelles hausses de taux). Le rebond à 3 mois de TLT (+3,3%) et IEF (+2,4%) signale néanmoins une timide rotation défensive.",
+    "titre": "Momentum fragilisé : le durcissement de la Fed menace le portefeuille mixte",
+    "commentaire": "Le classement momentum illustre un environnement clairement défensif malgré un régime mécanique encore « mixte ». Toutes les classes d'actions (SPY à -3,6 %, EFA à -4,6 %, EEM à -8,7 %) ainsi que l'or (-15,0 %) affichent un momentum absolu négatif, laissant environ un tiers du portefeuille en liquidités faute de refuge obligataire éligible (IEF et TLT sous-performant les T-Bills). Seuls DBC (+6,5 %) et VNQ (+4,2 %) conservent un biais positif, permettant de contenir la baisse du portefeuille à -5,53 % contre -7,77 % pour le SPY. Toutefois, une divergence majeure apparaît : le leadership de DBC repose uniquement sur sa performance à 12 mois (+29,6 %), masquant un décrochage de -13,4 % sur 3 mois. Cette fragilité coïncide avec le ton plus restrictif de la Fed pour 2027, l'envolée du dollar et un VIX élevé à 23,8. Si Wall Street tente un rebond ponctuel, les anticipations de taux pèsent sur les matières premières et menacent l'immobilier coté (VNQ).",
     "risques": [
-      "Effondrement du momentum de DBC : avec -15,4% sur 3 mois et un pétrole au plus bas de 4 mois, l'actif risque de passer en momentum absolu négatif avant la rotation du 1er janvier.",
-      "Sensibilité de VNQ au resserrement monétaire : de nouvelles hausses de taux de la Fed en janvier pénaliseraient directement l'immobilier coté, dernier rempart positif à 3 mois (+1,6%).",
-      "Absence de relais obligataire : le maintien d'IEF (+0,4%) et de TLT (-0,2%) sous le seuil des T-Bills prive le portefeuille d'un amortisseur obligataire en cas de poursuite de la baisse des marchés."
+      "Poursuite de la chute de DBC (-13,4 % sur 3 mois) sous l'effet d'un dollar fort et de la pression sur le pétrole avant la rotation du 2027-01-01.",
+      "Retournement de VNQ (score modeste de +4,2 %) si les anticipations de relèvement de taux de la Fed en 2027 font remonter les rendements longs.",
+      "Absence de protection obligataire active (IEF et TLT en momentum absolu négatif) dans un marché nerveux avec un VIX à 23,8."
     ],
     "a_surveiller": [
-      "Érosion des scores de DBC (+4,4%) et VNQ (+3,4%) vers un momentum absolu négatif d'ici la rotation du 2027-01-01, ce qui déclencherait un passage en régime 100% défensif.",
-      "Franchissement du seuil T-Bills par IEF (+0,4%) ou TLT (-0,2%) si leur reprise sur 3 mois (+2,4% et +3,3%) parvient à compenser les pertes à 6 et 12 mois.",
-      "Prochaines publications d'inflation américaines et prises de parole de la Fed avant l'échéance de janvier pour valider le risque d'une nouvelle hausse de taux."
+      "L'érosion des scores de DBC (+6,5 %) et de VNQ (+4,2 %) à l'approche du rebalancement du 2027-01-01, pouvant déclencher un passage en régime 100 % défensif.",
+      "Un éventuel passage en momentum absolu positif de l'ETF refuge IEF (actuellement à +0,2 % brut mais négatif face aux T-Bills) ou de TLT (-1,4 %).",
+      "Les prochains chiffres d'inflation américains et les interventions des gouverneurs de la Fed (dont Michelle Bowman) d'ici fin décembre."
     ],
     "modele": "gemini-4-hydrogen"
   }
