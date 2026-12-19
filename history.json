@@ -15138,5 +15138,163 @@
       ],
       "modele": "gemini-4-hydrogen"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "nav": 9544.86,
+    "bench_spy": 9527.43,
+    "bench_6040": 9609.79,
+    "cash": 3206.97,
+    "frais_cumules": 16.93,
+    "vix": 17.4,
+    "regime_strategie": "mixte",
+    "rebalance": false,
+    "trades": [],
+    "positions": [
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "parts": 107.0418,
+        "prix": 29.19,
+        "valeur": 3124.55,
+        "prix_revient": 28.84,
+        "date_achat": "2026-07-15"
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "parts": 33.5037,
+        "prix": 95.91,
+        "valeur": 3213.34,
+        "prix_revient": 95.72,
+        "date_achat": "2026-12-03"
+      }
+    ],
+    "momentum": [
+      {
+        "ticker": "SPY",
+        "nom": "S&P 500 (actions US)",
+        "type": "risque",
+        "r3m": -0.0559,
+        "r6m": -0.0346,
+        "r12m": 0.0707,
+        "score": -0.0066,
+        "excess": -0.0281,
+        "selectionne": false,
+        "rang": 3
+      },
+      {
+        "ticker": "QQQ",
+        "nom": "Nasdaq 100 (tech US)",
+        "type": "risque",
+        "r3m": -0.074,
+        "r6m": -0.0969,
+        "r12m": 0.0961,
+        "score": -0.0249,
+        "excess": -0.0464,
+        "selectionne": false,
+        "rang": 4
+      },
+      {
+        "ticker": "EFA",
+        "nom": "Actions internationales développées",
+        "type": "risque",
+        "r3m": -0.0669,
+        "r6m": -0.0619,
+        "r12m": 0.0482,
+        "score": -0.0269,
+        "excess": -0.0484,
+        "selectionne": false,
+        "rang": 5
+      },
+      {
+        "ticker": "EEM",
+        "nom": "Actions émergentes",
+        "type": "risque",
+        "r3m": -0.1297,
+        "r6m": -0.1759,
+        "r12m": 0.1069,
+        "score": -0.0662,
+        "excess": -0.0877,
+        "selectionne": false,
+        "rang": 7
+      },
+      {
+        "ticker": "GLD",
+        "nom": "Or",
+        "type": "risque",
+        "r3m": -0.1545,
+        "r6m": -0.1238,
+        "r12m": -0.1432,
+        "score": -0.1405,
+        "excess": -0.162,
+        "selectionne": false,
+        "rang": 8
+      },
+      {
+        "ticker": "DBC",
+        "nom": "Matières premières (panier large)",
+        "type": "risque",
+        "r3m": -0.1136,
+        "r6m": 0.0565,
+        "r12m": 0.3362,
+        "score": 0.093,
+        "excess": 0.0716,
+        "selectionne": true,
+        "rang": 1
+      },
+      {
+        "ticker": "VNQ",
+        "nom": "Immobilier coté US (REITs)",
+        "type": "risque",
+        "r3m": 0.0412,
+        "r6m": 0.0213,
+        "r12m": 0.1175,
+        "score": 0.06,
+        "excess": 0.0385,
+        "selectionne": true,
+        "rang": 2
+      },
+      {
+        "ticker": "TLT",
+        "nom": "Obligations US 20+ ans",
+        "type": "risque",
+        "r3m": 0.0039,
+        "r6m": -0.0488,
+        "r12m": -0.0396,
+        "score": -0.0281,
+        "excess": -0.0496,
+        "selectionne": false,
+        "rang": 6
+      },
+      {
+        "ticker": "IEF",
+        "nom": "Obligations US 7-10 ans (refuge)",
+        "type": "refuge",
+        "r3m": 0.0144,
+        "r6m": -0.0138,
+        "r12m": -0.0172,
+        "score": -0.0056,
+        "excess": -0.0271,
+        "selectionne": false,
+        "rang": null
+      }
+    ],
+    "ia": {
+      "regime": "risk_off",
+      "titre": "Taux restrictifs : seul le cash amortit l'essoufflement des actifs",
+      "commentaire": "Le classement momentum reflète un marché sous pression généralisée où seuls deux actifs sur huit affichent un momentum absolu positif : les matières premières (DBC, +9,3 %) et l'immobilier coté américain (VNQ, +6,0 %). Les actions globales, les obligations souveraines (TLT, IEF) et l'or (GLD, -14,1 %) restent sous le rendement du cash, maintenant mécaniquement un tiers du portefeuille en liquidités. Ce positionnement défensif est cohérent avec le durcissement monétaire : la BCE vient de relever ses taux pour la troisième fois de l'année et John Williams (Fed) évoque une politique restrictive face à une inflation alimentée par la demande et l'IA. Deux tensions majeures émergent toutefois. D'une part, la première place de DBC masque un repli de 11,4 % sur 3 mois, lié au recul du pétrole et à la flambée du dollar. D'autre part, VNQ résiste malgré la remontée des rendements obligataires. Enfin, avec un VIX modéré (17,4) et un rebond technique à Wall Street (+4,14 % sur le Nasdaq), SPY (-0,7 %) et IEF (-0,6 %) frôlent le seuil de bascule avant la rotation du 1er janvier.",
+      "risques": [
+        "Retournement tardif de DBC dont le score (+9,3 %) ne tient plus que par l'effet de base à 12 mois (+33,6 %) alors que la dynamique à 3 mois chute (-11,4 %).",
+        "Vulnérabilité de VNQ face à la hausse des taux souverains et aux annonces de politiques monétaires restrictives en Europe et aux États-Unis.",
+        "Risque de faux signal (whipsaw) sur les actions américaines : le rebond récent du Nasdaq pourrait hisser SPY en momentum positif juste avant la rotation du 2027-01-01 dans un contexte toujours inflationniste."
+      ],
+      "a_surveiller": [
+        "Franchissement de la barre des 0 % en momentum absolu pour SPY (-0,7 %) et IEF (-0,6 %) d'ici le rebalancement mensuel du 2027-01-01.",
+        "Érosion du score à 6 mois de DBC (+5,6 %) si la baisse du pétrole et la vigueur du dollar se poursuivent.",
+        "Communications de la Fed concernant le calendrier de potentielles hausses de taux en 2027 face aux pressions inflationnistes liées à l'IA."
+      ],
+      "modele": "gemini-4-hydrogen"
+    }
   }
 ]
